@@ -1,0 +1,27 @@
+{% extends "base.html" %} {% block content %} {% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Django Static Practice</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static '/css/style.css' %}" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Django Static Files Working ✅</h1>
+
+      <p>
+        Agar ye page styled lag raha hai aur button click par alert aa raha hai,
+        matlab static folder sahi kaam kar raha hai 💪
+      </p>
+
+      <button onclick="showMessage()">Click Me</button>
+    </div>
+
+    <!-- JS -->
+    <script src="{% static '/js/main.js' %}"></script>
+  </body>
+</html>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends 'base.html' %} {% load static %}{% block title %}JavaScript
+Questions{% endblock %} {% block content %}
+<div class="container">
+  <h1>JavaScript Interview Questions ⚡</h1>
+
+  <ul class="qa-list">
+    <li>
+      <h3>Q1. What is JavaScript?</h3>
+      <p>
+        JavaScript is a scripting language used to create dynamic and
+        interactive web pages.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q2. Difference between var, let and const?</h3>
+      <p>
+        <strong>var</strong> is function-scoped, while <strong>let</strong> and
+        <strong>const</strong> are block-scoped.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q3. What is hoisting?</h3>
+      <p>
+        Hoisting is JavaScript behavior where variable and function declarations
+        are moved to the top of their scope.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q4. What is closure?</h3>
+      <p>
+        A closure gives access to an outer function’s variables from an inner
+        function even after the outer function has finished execution.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q5. Difference between == and === ?</h3>
+      <p>
+        <strong>==</strong> compares values only, while
+        <strong>===</strong> compares both value and data type.
+      </p>
+    </li>
+  </ul>
+</div>
+{% endblock %}

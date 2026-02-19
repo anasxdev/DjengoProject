@@ -1,0 +1,15 @@
+{% load static %}
+
+<!doctype html>
+<html>
+  <head>
+    {% comment %}
+    <title>{% block title %}{% endblock %}</title>
+    {% endcomment %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    {% include 'includes/header.html' %} {% block content %}{% endblock %}
+    {%include 'includes/footer.html' %}
+  </body>
+</html>

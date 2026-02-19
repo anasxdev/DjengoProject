@@ -1,0 +1,53 @@
+{% extends 'base.html' %} {% load static %} {% block title %}CSS
+Questions{%endblock %} {% block content %}
+<div class="container">
+  <h1>CSS Interview Questions 🎨</h1>
+
+  <ul class="qa-list">
+    <li>
+      <h3>Q1. What is CSS?</h3>
+      <p>
+        CSS stands for Cascading Style Sheets. It is used to style and layout
+        web pages.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q2. Difference between class and id?</h3>
+      <p>
+        <strong>class</strong> can be used multiple times, while
+        <strong>id</strong> is unique and used only once.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q3. What is the CSS box model?</h3>
+      <p>The CSS box model consists of content, padding, border, and margin.</p>
+    </li>
+
+    <li>
+      <h3>Q4. Difference between display: none and visibility: hidden?</h3>
+      <p>
+        <strong>display: none</strong> removes the element from layout, while
+        <strong>visibility: hidden</strong> hides it but keeps space.
+      </p>
+    </li>
+
+    <li>
+      <h3>Q5. What is position in CSS?</h3>
+      <p>
+        CSS position property defines how an element is positioned on a page
+        (static, relative, absolute, fixed, sticky).
+      </p>
+    </li>
+
+    <li>
+      <h3>Q6. What is Flexbox?</h3>
+      <p>
+        Flexbox is a one-dimensional layout model used to align and distribute
+        space among items.
+      </p>
+    </li>
+  </ul>
+</div>
+{% endblock %}

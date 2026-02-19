@@ -1,0 +1,44 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}My Q&A Portal{% endblock %}</title>
+  </head>
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+      <div class="nav-container">
+        <h2 class="logo">Anas<span>Q&A</span></h2>
+
+        <nav>
+          <ul class="nav-links">
+            {% comment %} {{request.path}} {% endcomment %}
+            <li class="{% if request.path == '/' %}active{% endif %}">
+              <a href="{% url 'home' %}">Home</a>
+            </li>
+
+            <li class="{% if request.path == '/markup/' %}active{% endif%}">
+              <a href="{% url 'markup' %}">HTML</a>
+            </li>
+            <li class="{%if request.path == '/css/'%}active{% endif %}">
+              <a href="{% url 'css' %}">CSS</a>
+            </li>
+            <li class="{% if request.path == '/js/'%}active{% endif %}">
+              <a href="{%url 'js'%}">JavaScript</a>
+            </li>
+            <li class="{% if request.path == '/react/'%}active{% endif %}">
+              <a href="{%url 'react'%}">React</a>
+            </li>
+            <li class="{% if request.path == '/form/'%}active{% endif %}">
+              <a href="{%url 'form'%}">Get_Form</a>
+            </li>
+            <li class="{% if request.path == '/post_form/'%}active{% endif %}">
+              <a href="{%url 'post_form'%}">Post_Form</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+  </body>
+</html>

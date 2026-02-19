@@ -1,0 +1,26 @@
+{% extends 'base.html' %} {% block content %}
+<div class="container">
+  <h2>POST Method Form</h2>
+
+  <form method="POST" action="{%url 'react'%}">
+    {% csrf_token %}
+    <input
+      type="text"
+      name="num11"
+      value="{{value1}}"
+      placeholder="Enter your Number"
+    />
+    <input
+      type="text"
+      name="num22"
+      value="{{value2}}"
+      placeholder="Enter your Number"
+    />
+    <button type="submit">Submit</button>
+  </form>
+
+  {% if message %}
+  <h3>{{ message }}</h3>
+  {% endif %}
+</div>
+{% endblock %}
